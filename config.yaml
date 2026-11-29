@@ -1,0 +1,30 @@
+# Configuracion de los experimentos del simulador de estado epistemico.
+# Este archivo cumple doble funcion: administra los experimentos Y documenta
+# exactamente que se corrio (va al repositorio = reproducibilidad).
+
+# Parametros compartidos por todos los experimentos.
+defaults:
+  T: 200            # turnos por corrida
+  R: 30             # corridas independientes por configuracion
+  seed: 42          # semilla base (reproducibilidad absoluta)
+  rho: 0.05         # amplitud del ruido de la confianza declarada
+  alpha_fijo: 0.20  # tasa de la variante 'constante'
+  alpha_min: 0.05   # piso de la variante 'con_piso'
+  ventana_M: 10     # ventana de la media movil para suavizar b
+  umbral: 0.15      # tolerancia para clasificar la brecha en un perfil
+  diag_ini: 10      # inicio de la ventana de diagnostico (salta el transitorio)
+  diag_fin: 50      # fin de la ventana de diagnostico (antes del efecto techo)
+
+experimentos:
+  A:                # estatico, verificacion de cordura
+    k0: 0.70
+    eta: 0.0
+    perfil: calibrado
+  B:                # dinamico, el proyecto real (blanco movil)
+    k0: 0.30
+    eta: 0.02
+    perfil: calibrado
+  C:                # diagnostico (correr los 3 perfiles)
+    k0: 0.30
+    eta: 0.02
+    perfil: [calibrado, sobreconfiado, subconfiado]

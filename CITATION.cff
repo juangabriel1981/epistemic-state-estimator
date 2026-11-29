@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Epistemic-state estimator: a simulation testbed for prediction-error tracking of a synthetic learner"
+abstract: >-
+  Reference implementation that verifies, by simulation, a prediction-error
+  estimator (Rescorla-Wagner-style) of a synthetic learner's epistemic state
+  (knowledge, confidence and calibration). Fully reproducible with fixed seeds.
+type: software
+authors:
+  - given-names: "Juan Gabriel"
+    family-names: "Sáenz"
+    email: "juansaees@unisabana.edu.co"
+    affiliation: "Universidad de La Sabana, Chía, Colombia"
+    orcid: "https://orcid.org/0009-0006-2075-3204"
+license: MIT
+keywords:
+  - prediction error
+  - Rescorla-Wagner
+  - learner modeling
+  - calibration
+  - knowledge tracing
+  - agent-based simulation
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: "A Prediction-Error Estimator for the Learner's Epistemic State: Simulation-Based Verification"
+  authors:
+    - given-names: "Juan Gabriel"
+      family-names: "Sáenz"
+      orcid: "https://orcid.org/0009-0006-2075-3204"
+    - given-names: "Ana Dolores"
+      family-names: "Vargas"
+      orcid: "https://orcid.org/0000-0002-5633-0901"
+    - given-names: "Hugo"
+      family-names: "Franco"
+      orcid: "https://orcid.org/0000-0002-7688-7600"
+  collection-title: "SmartTech-IC 2026 (Springer proceedings)"
+  year: 2026
+  notes: "In press. Add the DOI when available."
